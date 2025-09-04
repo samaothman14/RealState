@@ -1,0 +1,13 @@
+# Real Estate Dashboard
+
+This repository contains an interactive Real Estate Dashboard built in Power BI.  
+The dashboard provides valuable insights into property sales, profit trends, customer behavior, and market performance.  
+
+## Features
+- 📊 **Sales Insights**: Analyze total sales, minimum/maximum values, and average prices.  
+- 🏠 **Property Analysis**: Explore sales by year built, land use, and property types.  
+- 📈 **Trends**: Identify growth patterns over different time periods.  
+- 🌍 **Market Overview**: Summarize overall real estate market performance.  
+
+## File
+- `RealEstateDashboard.pbix`: Power BI project file.
